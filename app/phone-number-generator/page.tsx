@@ -6,9 +6,10 @@ import CountrySearch from "@/components/CountrySearch";
 import { Suspense } from 'react';
 
 export const metadata: Metadata = {
-  title: "Random Phone Numbers - Choose A Country To Generate Random Phone Numbers",
+  title: "Random Phone Numbers by Country - Generate Phone Numbers for 50+ Countries",
   description:
-    "Generate random phone numbers for multiple countries. Create test phone numbers with proper formats and area codes. Perfect for testing and development.",
+    "Generate random phone numbers for 50+ countries with proper formats and area codes. Free tool for testing, development, and bulk generation with Excel export.",
+  keywords: ["random phone numbers by country", "international phone numbers", "country phone generator", "test phone numbers"]
 };
 
 export const viewport = {

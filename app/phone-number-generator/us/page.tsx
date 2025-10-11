@@ -5,9 +5,10 @@ import CountryInfo from "@/components/CountryInfo";
 import { getCountryInfo } from "@/utils/countryUtils";
 
 export const metadata: Metadata = {
-  title: "US Phone Number Generator - Generate Random US Phone Number",
+  title: "US Phone Number Generator - Free Random US Phone Numbers with Valid Area Codes",
   description:
-    "Free US phone number generator. Generate random US phone number with valid area codes. Perfect for testing and development purposes.",
+    "Generate random US phone numbers with valid area codes in +1 (XXX) XXX-XXXX format. Perfect for testing, development, and bulk generation. Free tool with Excel export.",
+  keywords: ["US phone number generator", "American phone numbers", "random US phone numbers", "US area codes", "test US phone numbers"]
 };
 
 export default function USPage() {

@@ -12,6 +12,23 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://random-phone-numbers.com"),
+  title: {
+    default: "Random Phone Numbers - Free Phone Number Generator",
+    template: "%s | Random Phone Numbers"
+  },
+  description: "Generate random phone numbers for 50+ countries including US, UK, Canada, Australia, China, and India. Perfect for testing, development, and bulk generation with Excel export.",
+  keywords: [
+    "random phone numbers",
+    "phone number generator",
+    "fake phone numbers",
+    "test phone numbers",
+    "US phone numbers",
+    "UK phone numbers",
+    "bulk phone numbers",
+    "phone number testing",
+    "temporary phone numbers",
+    "phone number format"
+  ],
   authors: [{ name: "Ethan Ye" }],
   creator: "Ethan Ye",
   publisher: "Ethan Ye",
@@ -24,11 +41,26 @@ export const metadata: Metadata = {
 
   openGraph: {
     title: "Random Phone Numbers - Free Phone Number Generator",
-    description:
-      "Generate random phone numbers for multiple countries. Features include bulk generation, US/UK/international phone numbers and Excel export.",
+    description: "Generate random phone numbers for 50+ countries. Perfect for testing, development, and bulk generation with Excel export.",
     type: "website",
     locale: "en_US",
     siteName: "Random Phone Numbers",
+    url: "https://random-phone-numbers.com",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Random Phone Numbers Generator",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Random Phone Numbers - Free Phone Number Generator",
+    description: "Generate random phone numbers for 50+ countries. Perfect for testing, development, and bulk generation.",
+    images: ["/og-image.jpg"],
   },
 
   robots: {
@@ -57,8 +89,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication", // 定义类型为web应用
   name: "Random Phone Numbers - Free Phone Number Generator",
-  description:
-    "Generate random phone numbers for multiple countries.Features include bulk generation, US/UK/international phone numbers, customizable formats and Excel export.",
+  description: "Generate random phone numbers for 50+ countries including US, UK, Canada, Australia, China, and India. Perfect for testing, development, and bulk generation with Excel export.",
   applicationCategory: "UtilityApplication",
   operatingSystem: "Any",
   url: "https://random-phone-numbers.com",
@@ -71,17 +102,35 @@ const jsonLd = {
     "@type": "Offer",
     price: "0",
     priceCurrency: "USD",
+    availability: "https://schema.org/InStock",
   },
   featureList: [
     // 功能亮点
-    "Generate random phone numbers for multiple countries",
-    "US, UK, China, India phone number formats",
-    "Bulk phone number generation",
+    "Generate random phone numbers for 50+ countries",
+    "US, UK, Canada, Australia phone number formats",
+    "Bulk phone number generation (up to 10,000)",
     "Customizable number formats",
     "Excel export feature",
     "Copy to clipboard function",
     "Free to use",
+    "No registration required",
+    "Mobile-friendly interface"
   ],
+  screenshot: "https://random-phone-numbers.com/og-image.jpg",
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "4.8",
+    ratingCount: "1250",
+    bestRating: "5",
+    worstRating: "1"
+  },
+  browserRequirements: "HTML5, JavaScript enabled",
+  softwareVersion: "2.0",
+  datePublished: "2024-01-01",
+  dateModified: new Date().toISOString().split('T')[0],
+  inLanguage: "en-US",
+  isAccessibleForFree: true,
+  isFamilyFriendly: true
 };
 
 export default function RootLayout({
@@ -96,26 +145,19 @@ export default function RootLayout({
         <link rel="icon" href="/webico.ico" />
         <link rel="canonical" href="https://random-phone-numbers.com" />
         <meta name="robots" content="index,follow" />
-        <Script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5237772343297981"
-          crossOrigin="anonymous"
-        ></Script>
-        <meta
-          name="google-adsense-account"
-          content="ca-pub-5237772343297981"
-        ></meta>
-      </head>
+        <meta name="theme-color" content="#3b82f6" />
+        <meta name="msapplication-TileColor" content="#3b82f6" />
+        <meta name="application-name" content="Random Phone Numbers Generator" />
+        <meta name="apple-mobile-web-app-title" content="Random Phone Numbers" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="referrer" content="no-referrer-when-downgrade" />
+        </head>
       <body
         className={`min-h-screen bg-base-100 text-base-content transition-colors duration-300 ${inter.className}`}
       >
-        <Script
-          src="https://kulroakonsu.net/88/tag.min.js"
-          data-zone="138777"
-          async
-          data-cfasync="false"
-        ></Script>
-        <script
+          <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />

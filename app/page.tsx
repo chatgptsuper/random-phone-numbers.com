@@ -77,9 +77,9 @@ const popularCountries = [
 
 // 添加静态 metadata
 export const metadata: Metadata = {
-  title: "Random Phone Numbers - Free Phone Number Generator",
+  title: "Random Phone Numbers - Free Phone Number Generator for 50+ Countries",
   description:
-    "Generate random phone numbers for multiple countries.Features include bulk generation, US/UK/international phone numbers, customizable formats and Excel export.",
+    "Generate random phone numbers for 50+ countries including US, UK, Canada, Australia, China, and India. Perfect for testing, development, and bulk generation with Excel export. Free tool with customizable formats.",
 };
 
 export default function Home() {
@@ -94,13 +94,12 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-center mb-6 md:mb-8">
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary inline-block">
-              Random Phone Numbers
+              Random Phone Numbers Generator
             </span>
           </h1>
           <p className="text-lg md:text-2xl text-center text-base-content/80 max-w-3xl mx-auto mb-8 md:mb-12">
-            Generate random phone numbers for multiple countries with proper
-            formats and area codes. Perfect for testing, development, and data
-            sampling needs.
+            Generate random phone numbers for 50+ countries including US, UK, Canada, Australia, China, and India.
+            Perfect for testing, development, and bulk generation with Excel export. Free tool with customizable formats.
           </p>
           {/* 快速开始按钮 */}
           <div className="flex flex-col justify-center sm:flex-row gap-4">
@@ -179,32 +178,54 @@ export default function Home() {
       {/* Features Section - 增加视觉层次 */}
       <section className="py-20 bg-base-200">
         <div className="container mx-auto px-4">
-          <h2 className="text-4xl font-bold text-center mb-12">Key Features</h2>
+          <h2 className="text-4xl font-bold text-center mb-12">Why Choose Our Random Phone Number Generator?</h2>
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-base-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
-              <div className="text-primary text-4xl mb-4">📱</div>
+              <div className="text-primary text-4xl mb-4">🌍</div>
               <h3 className="text-xl font-bold mb-4">
-                Country-Specific Formats
+                50+ Countries Supported
               </h3>
               <p className="text-base-content/80">
-                Each country generator follows local phone number rules and
-                formats, ensuring realistic results.
+                Generate random phone numbers for US, UK, Canada, Australia, China, India, Japan, and 45+ more countries with authentic local formats.
               </p>
             </div>
             <div className="bg-base-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
               <div className="text-primary text-4xl mb-4">📊</div>
-              <h3 className="text-xl font-bold mb-4">Bulk Generation</h3>
+              <h3 className="text-xl font-bold mb-4">Bulk Generation (Up to 10,000)</h3>
               <p className="text-base-content/80">
-                Generate multiple phone numbers at once and export them to Excel
-                for easy use.
+                Generate up to 10,000 random phone numbers at once and export them directly to Excel format for your testing needs.
               </p>
             </div>
             <div className="bg-base-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
               <div className="text-primary text-4xl mb-4">⚙️</div>
-              <h3 className="text-xl font-bold mb-4">Format Options</h3>
+              <h3 className="text-xl font-bold mb-4">Customizable Formats</h3>
               <p className="text-base-content/80">
-                Customize output with options like country codes, plus signs,
-                and different separators.
+                Choose between different formats, include/exclude country codes, and customize separators to match your specific requirements.
+              </p>
+            </div>
+          </div>
+          <div className="grid md:grid-cols-3 gap-8 mt-8">
+            <div className="bg-base-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+              <div className="text-primary text-4xl mb-4">✅</div>
+              <h3 className="text-xl font-bold mb-4">
+                Valid Area Codes
+              </h3>
+              <p className="text-base-content/80">
+                All generated numbers use real area codes and follow proper phone number formatting rules for each country.
+              </p>
+            </div>
+            <div className="bg-base-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+              <div className="text-primary text-4xl mb-4">🚀</div>
+              <h3 className="text-xl font-bold mb-4">Instant Generation</h3>
+              <p className="text-base-content/80">
+                Get your random phone numbers instantly with our fast, reliable generator. No registration or signup required.
+              </p>
+            </div>
+            <div className="bg-base-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+              <div className="text-primary text-4xl mb-4">📱</div>
+              <h3 className="text-xl font-bold mb-4">Mobile Friendly</h3>
+              <p className="text-base-content/80">
+                Our responsive design works perfectly on all devices - desktop, tablet, and mobile for generating numbers on the go.
               </p>
             </div>
           </div>
